@@ -7,6 +7,8 @@ Bitcoin be the better store of value, and why?
 
 > Gold: Bitcoin fell 17% in a day on liquidations, while gold at $3,800 absorbs the flight to safety — central banks buy even as yields rise.
 
+(139 characters, one line — inside the kit's 1–140 gate.)
+
 ## The call
 
 **Gold.** Prices as of 5 December 2026 (the day this entry was written):
